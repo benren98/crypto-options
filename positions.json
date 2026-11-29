@@ -420,10 +420,10 @@
     }
   ],
   "hedge": {
-    "qty": -0.32196,
+    "qty": -0.16097,
     "avg_entry": 59437.66,
-    "rebalances": 147,
-    "realized_pnl_usd": -2981.23,
+    "rebalances": 148,
+    "realized_pnl_usd": -3135.48,
     "history": [
       {
         "ts": "2026-06-07 03:32:05 UTC",
@@ -2603,6 +2603,21 @@
         "realized_cumul_usd": -2981.23,
         "delta_net_after_pct": 0.0,
         "note": "hedge net apr\u00e8s entr\u00e9e (BTC-4DEC26-50000-P) \u00b7 short augment\u00e9 \u2014 VWAP recalcul\u00e9"
+      },
+      {
+        "ts": "2026-11-29 18:18:17 UTC",
+        "side": "BUY",
+        "qty": 0.16099,
+        "spot": 60395.77,
+        "qty_before": -0.32196,
+        "qty_after": -0.16097,
+        "vwap_before": 59437.66,
+        "vwap_after": 59437.66,
+        "drift": 0.16099,
+        "realized_pnl_usd": -154.25,
+        "realized_cumul_usd": -3135.48,
+        "delta_net_after_pct": -0.0,
+        "note": "rachat partiel \u2014 VWAP entr\u00e9e inchang\u00e9"
       }
     ]
   },
