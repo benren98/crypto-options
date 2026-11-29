@@ -379,12 +379,50 @@
       ],
       "entry_score": 0.765,
       "entry_sizing_btc": 0.6
+    },
+    {
+      "instrument_name": "BTC-4DEC26-50000-P",
+      "strike": 50000.0,
+      "expiry_dt": "2026-12-04 08:00:00+00:00",
+      "tte_at_entry": 4.94,
+      "delta_at_entry": -0.059017170742680425,
+      "gamma_at_entry": 1.891285612803621e-05,
+      "vega_at_entry": 8.026366553478496,
+      "theta_at_entry": -74.01197471753214,
+      "iv_at_entry": 90.36353207367611,
+      "entry_price": 0.0027,
+      "entry_mark_price": 0.00278924,
+      "entry_price_usd": 158.45,
+      "entry_spot": 58685.3,
+      "contracts": 0.4,
+      "entry_ts": "2026-11-29 09:27:33 UTC",
+      "hedge_qty": -0.02361,
+      "hedge_entry_spot": 58685.3,
+      "hedge_avg_entry": 58669.63,
+      "hedge_rebalances": 1,
+      "hedge_history": [
+        {
+          "ts": "2026-11-29 09:27:33 UTC",
+          "side": "SELL",
+          "qty": -0.02361,
+          "spot": 58685.3,
+          "perp_price": 58669.63,
+          "qty_before": 0.0,
+          "qty_after": -0.02361,
+          "vwap_before": 0.0,
+          "vwap_after": 58669.63,
+          "drift": 0.05902,
+          "note": "hedge initial (perp mark $58669.63 vs index $58685.30)"
+        }
+      ],
+      "entry_score": 0.815,
+      "entry_sizing_btc": 0.4
     }
   ],
   "hedge": {
-    "qty": -0.23064,
-    "avg_entry": 59735.55,
-    "rebalances": 146,
+    "qty": -0.32196,
+    "avg_entry": 59437.66,
+    "rebalances": 147,
     "realized_pnl_usd": -2981.23,
     "history": [
       {
@@ -2550,6 +2588,21 @@
         "realized_cumul_usd": -2981.23,
         "delta_net_after_pct": 0.0,
         "note": "hedge net apr\u00e8s entr\u00e9e (BTC-2DEC26-54000-P) \u00b7 short augment\u00e9 \u2014 VWAP recalcul\u00e9"
+      },
+      {
+        "ts": "2026-11-29 09:27:33 UTC",
+        "side": "SELL",
+        "qty": -0.09132,
+        "spot": 58685.3,
+        "qty_before": -0.23064,
+        "qty_after": -0.32196,
+        "vwap_before": 59735.55,
+        "vwap_after": 59437.66,
+        "drift": -0.09132,
+        "realized_pnl_usd": 0.0,
+        "realized_cumul_usd": -2981.23,
+        "delta_net_after_pct": 0.0,
+        "note": "hedge net apr\u00e8s entr\u00e9e (BTC-4DEC26-50000-P) \u00b7 short augment\u00e9 \u2014 VWAP recalcul\u00e9"
       }
     ]
   },
