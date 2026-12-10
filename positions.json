@@ -1,5 +1,82 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "instrument_name": "BTC-18DEC26-38000-P",
+      "strike": 38000.0,
+      "expiry_dt": "2026-12-18 08:00:00+00:00",
+      "tte_at_entry": 8.18,
+      "delta_at_entry": -0.058355898712660226,
+      "gamma_at_entry": 1.3946227826044807e-05,
+      "vega_at_entry": 8.54106931310235,
+      "theta_at_entry": -59.547506526250494,
+      "iv_at_entry": 112.50046070561783,
+      "entry_price": 0.0043,
+      "entry_mark_price": 0.00456505,
+      "entry_price_usd": 210.61,
+      "entry_spot": 48979.54,
+      "contracts": 0.4,
+      "entry_ts": "2026-12-10 03:41:54 UTC",
+      "hedge_qty": -0.02334,
+      "hedge_entry_spot": 48979.54,
+      "hedge_avg_entry": 48961.64,
+      "hedge_rebalances": 1,
+      "hedge_history": [
+        {
+          "ts": "2026-12-10 03:41:54 UTC",
+          "side": "SELL",
+          "qty": -0.02334,
+          "spot": 48979.54,
+          "perp_price": 48961.64,
+          "qty_before": 0.0,
+          "qty_after": -0.02334,
+          "vwap_before": 0.0,
+          "vwap_after": 48961.64,
+          "drift": 0.05836,
+          "note": "hedge initial (perp mark $48961.64 vs index $48979.54)"
+        }
+      ],
+      "entry_score": 0.661,
+      "entry_sizing_btc": 0.4
+    },
+    {
+      "instrument_name": "BTC-13DEC26-43000-P",
+      "strike": 43000.0,
+      "expiry_dt": "2026-12-13 08:00:00+00:00",
+      "tte_at_entry": 3.18,
+      "delta_at_entry": -0.0767851138255925,
+      "gamma_at_entry": 3.132653419341296e-05,
+      "vega_at_entry": 6.58435779668762,
+      "theta_at_entry": -104.26627563375465,
+      "iv_at_entry": 98.63179822081793,
+      "entry_price": 0.0031,
+      "entry_mark_price": 0.00337074,
+      "entry_price_usd": 151.84,
+      "entry_spot": 48979.54,
+      "contracts": 0.3,
+      "entry_ts": "2026-12-10 03:41:54 UTC",
+      "hedge_qty": -0.02304,
+      "hedge_entry_spot": 48979.54,
+      "hedge_avg_entry": 48961.64,
+      "hedge_rebalances": 1,
+      "hedge_history": [
+        {
+          "ts": "2026-12-10 03:41:54 UTC",
+          "side": "SELL",
+          "qty": -0.02304,
+          "spot": 48979.54,
+          "perp_price": 48961.64,
+          "qty_before": 0.0,
+          "qty_after": -0.02304,
+          "vwap_before": 0.0,
+          "vwap_after": 48961.64,
+          "drift": 0.07679,
+          "note": "hedge initial (perp mark $48961.64 vs index $48979.54)"
+        }
+      ],
+      "entry_score": 0.543,
+      "entry_sizing_btc": 0.3
+    }
+  ],
   "hedge": {
     "qty": 0.0,
     "avg_entry": 59437.66,
@@ -9347,10 +9424,11 @@
     "move_1d_pct": -4.0,
     "move_3d_pct": -6.67
   },
-  "risk_off": true,
+  "risk_off": false,
   "risk_off_info": {
     "ts": "2026-12-03 13:20:50 UTC",
     "move_3d_pct": -12.0,
-    "dvol_3d_chg": 26.61
+    "dvol_3d_chg": 26.61,
+    "reentry_ts": "2026-12-10 03:41:51 UTC"
   }
 }
