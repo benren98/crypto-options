@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "instrument": "BTC-18DEC26-38000-P",
+    "tte_days": 7.5442,
+    "days_held": 0.635,
+    "entry_spot": 48979.54,
+    "entry_price_btc": 0.0043,
+    "current_price_btc": 0.0053,
+    "current_ask_btc": 0.0055,
+    "current_bid_btc": 0.005,
+    "current_iv_pct": 110.11,
+    "entry_iv_pct": 112.50046070561783,
+    "iv_change": -2.39,
+    "pnl_option_btc": -0.000341,
+    "pnl_option_usd": -16.17,
+    "pnl_pct_of_premium": -19.2,
+    "theta_theory_usd": 15.13,
+    "theta_daily_now_usd": 27.03,
+    "vrp_capture_pct": -106.9,
+    "live_delta": -0.02849,
+    "live_gamma": 8e-06,
+    "live_vega": 3.704
+  },
+  {
+    "instrument": "BTC-13DEC26-43000-P",
+    "tte_days": 2.5442,
+    "days_held": 0.635,
+    "entry_spot": 48979.54,
+    "entry_price_btc": 0.0031,
+    "current_price_btc": 0.0039,
+    "current_ask_btc": 0.0041,
+    "current_bid_btc": 0.0037,
+    "current_iv_pct": 93.58,
+    "entry_iv_pct": 98.63179822081793,
+    "iv_change": -5.05,
+    "pnl_option_btc": -0.000208,
+    "pnl_option_usd": -9.87,
+    "pnl_pct_of_premium": -21.66,
+    "theta_theory_usd": 19.86,
+    "theta_daily_now_usd": 38.93,
+    "vrp_capture_pct": -49.7,
+    "live_delta": -0.03072,
+    "live_gamma": 1.5e-05,
+    "live_vega": 2.1171
+  }
+]
