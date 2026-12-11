@@ -113,6 +113,44 @@
       ],
       "entry_score": 0.726,
       "entry_sizing_btc": 0.5
+    },
+    {
+      "instrument_name": "BTC-25DEC26-30000-P",
+      "strike": 30000.0,
+      "expiry_dt": "2026-12-25 08:00:00+00:00",
+      "tte_at_entry": 13.93,
+      "delta_at_entry": -0.033586009383646864,
+      "gamma_at_entry": 6.215075234134892e-06,
+      "vega_at_entry": 6.792087374899553,
+      "theta_at_entry": -32.22528543242538,
+      "iv_at_entry": 131.1027845635241,
+      "entry_price": 0.0036,
+      "entry_mark_price": 0.00375326,
+      "entry_price_usd": 167.69,
+      "entry_spot": 46580.43,
+      "contracts": 0.4,
+      "entry_ts": "2026-12-11 09:42:45 UTC",
+      "hedge_qty": -0.01343,
+      "hedge_entry_spot": 46580.43,
+      "hedge_avg_entry": 46556.98,
+      "hedge_rebalances": 1,
+      "hedge_history": [
+        {
+          "ts": "2026-12-11 09:42:45 UTC",
+          "side": "SELL",
+          "qty": -0.01343,
+          "spot": 46580.43,
+          "perp_price": 46556.98,
+          "qty_before": 0.0,
+          "qty_after": -0.01343,
+          "vwap_before": 0.0,
+          "vwap_after": 46556.98,
+          "drift": 0.03359,
+          "note": "hedge initial (perp mark $46556.98 vs index $46580.43)"
+        }
+      ],
+      "entry_score": 0.657,
+      "entry_sizing_btc": 0.4
     }
   ],
   "hedge": {
