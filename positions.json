@@ -115,44 +115,6 @@
       "entry_sizing_btc": 0.4
     },
     {
-      "instrument_name": "BTC-15DEC26-44000-P",
-      "strike": 44000.0,
-      "expiry_dt": "2026-12-15 08:00:00+00:00",
-      "tte_at_entry": 3.21,
-      "delta_at_entry": -0.12698961847682222,
-      "gamma_at_entry": 6.621798237290966e-05,
-      "vega_at_entry": 9.249133819312728,
-      "theta_at_entry": -101.76918417329797,
-      "iv_at_entry": 69.57469162777888,
-      "entry_price": 0.0041,
-      "entry_mark_price": 0.00432115,
-      "entry_price_usd": 194.26,
-      "entry_spot": 47381.46,
-      "contracts": 0.2,
-      "entry_ts": "2026-12-12 02:51:44 UTC",
-      "hedge_qty": -0.0254,
-      "hedge_entry_spot": 47381.46,
-      "hedge_avg_entry": 47366.39,
-      "hedge_rebalances": 1,
-      "hedge_history": [
-        {
-          "ts": "2026-12-12 02:51:44 UTC",
-          "side": "SELL",
-          "qty": -0.0254,
-          "spot": 47381.46,
-          "perp_price": 47366.39,
-          "qty_before": 0.0,
-          "qty_after": -0.0254,
-          "vwap_before": 0.0,
-          "vwap_after": 47366.39,
-          "drift": 0.12699,
-          "note": "hedge initial (perp mark $47366.39 vs index $47381.46)"
-        }
-      ],
-      "entry_score": 0.454,
-      "entry_sizing_btc": 0.2
-    },
-    {
       "instrument_name": "BTC-17DEC26-43000-P",
       "strike": 43000.0,
       "expiry_dt": "2026-12-17 08:00:00+00:00",
@@ -227,13 +189,51 @@
       ],
       "entry_score": 0.569,
       "entry_sizing_btc": 0.4
+    },
+    {
+      "instrument_name": "BTC-19DEC26-39000-P",
+      "strike": 39000.0,
+      "expiry_dt": "2026-12-19 08:00:00+00:00",
+      "tte_at_entry": 3.18,
+      "delta_at_entry": -0.08032578810677604,
+      "gamma_at_entry": 3.324159918099163e-05,
+      "vega_at_entry": 6.216677898835194,
+      "theta_at_entry": -105.23876450122103,
+      "iv_at_entry": 106.06883259758825,
+      "entry_price": 0.0036,
+      "entry_mark_price": 0.00380215,
+      "entry_price_usd": 160.98,
+      "entry_spot": 44717.96,
+      "contracts": 0.4,
+      "entry_ts": "2026-12-16 03:43:13 UTC",
+      "hedge_qty": -0.03213,
+      "hedge_entry_spot": 44717.96,
+      "hedge_avg_entry": 44680.73,
+      "hedge_rebalances": 1,
+      "hedge_history": [
+        {
+          "ts": "2026-12-16 03:43:13 UTC",
+          "side": "SELL",
+          "qty": -0.03213,
+          "spot": 44717.96,
+          "perp_price": 44680.73,
+          "qty_before": 0.0,
+          "qty_after": -0.03213,
+          "vwap_before": 0.0,
+          "vwap_after": 44680.73,
+          "drift": 0.08033,
+          "note": "hedge initial (perp mark $44680.73 vs index $44717.96)"
+        }
+      ],
+      "entry_score": 0.659,
+      "entry_sizing_btc": 0.4
     }
   ],
   "hedge": {
-    "qty": -0.23768,
+    "qty": -0.12566,
     "avg_entry": 44989.77,
-    "rebalances": 153,
-    "realized_pnl_usd": -2493.61,
+    "rebalances": 154,
+    "realized_pnl_usd": -2463.16,
     "history": [
       {
         "ts": "2026-06-07 03:32:05 UTC",
@@ -2515,6 +2515,21 @@
         "realized_cumul_usd": -2493.61,
         "delta_net_after_pct": 0.0,
         "note": "hedge net apr\u00e8s entr\u00e9e (BTC-16DEC26-41000-P) \u00b7 short augment\u00e9 \u2014 VWAP recalcul\u00e9"
+      },
+      {
+        "ts": "2026-12-16 03:43:13 UTC",
+        "side": "BUY",
+        "qty": 0.11202,
+        "spot": 44717.96,
+        "qty_before": -0.23768,
+        "qty_after": -0.12566,
+        "vwap_before": 44989.77,
+        "vwap_after": 44989.77,
+        "drift": 0.11202,
+        "realized_pnl_usd": 30.45,
+        "realized_cumul_usd": -2463.16,
+        "delta_net_after_pct": -0.0,
+        "note": "hedge net apr\u00e8s entr\u00e9e (BTC-19DEC26-39000-P) \u00b7 rachat partiel \u2014 VWAP entr\u00e9e inchang\u00e9"
       }
     ]
   },
@@ -9672,6 +9687,51 @@
       "exit_reason": "expiration",
       "pnl_btc": 0.00093,
       "pnl_usd": 45.55
+    },
+    {
+      "instrument_name": "BTC-15DEC26-44000-P",
+      "strike": 44000.0,
+      "expiry_dt": "2026-12-15 08:00:00+00:00",
+      "tte_at_entry": 3.21,
+      "delta_at_entry": -0.12698961847682222,
+      "gamma_at_entry": 6.621798237290966e-05,
+      "vega_at_entry": 9.249133819312728,
+      "theta_at_entry": -101.76918417329797,
+      "iv_at_entry": 69.57469162777888,
+      "entry_price": 0.0041,
+      "entry_mark_price": 0.00432115,
+      "entry_price_usd": 194.26,
+      "entry_spot": 47381.46,
+      "contracts": 0.2,
+      "entry_ts": "2026-12-12 02:51:44 UTC",
+      "hedge_qty": -0.0254,
+      "hedge_entry_spot": 47381.46,
+      "hedge_avg_entry": 47366.39,
+      "hedge_rebalances": 1,
+      "hedge_history": [
+        {
+          "ts": "2026-12-12 02:51:44 UTC",
+          "side": "SELL",
+          "qty": -0.0254,
+          "spot": 47381.46,
+          "perp_price": 47366.39,
+          "qty_before": 0.0,
+          "qty_after": -0.0254,
+          "vwap_before": 0.0,
+          "vwap_after": 47366.39,
+          "drift": 0.12699,
+          "note": "hedge initial (perp mark $47366.39 vs index $47381.46)"
+        }
+      ],
+      "entry_score": 0.454,
+      "entry_sizing_btc": 0.2,
+      "exit_price": 0.0,
+      "exit_spot": 44234.57,
+      "exit_ts": "2026-12-16 03:43:07 UTC",
+      "tte_at_exit": 0.0,
+      "exit_reason": "expiration",
+      "pnl_btc": 0.00082,
+      "pnl_usd": 38.85
     }
   ],
   "last_updated": "2026-08-17 15:16:38 UTC",
