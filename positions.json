@@ -229,44 +229,6 @@
       "entry_sizing_btc": 0.3
     },
     {
-      "instrument_name": "BTC-22DEC26-42000-P",
-      "strike": 42000.0,
-      "expiry_dt": "2026-12-22 08:00:00+00:00",
-      "tte_at_entry": 3.45,
-      "delta_at_entry": -0.12015023656333079,
-      "gamma_at_entry": 6.292438388403381e-05,
-      "vega_at_entry": 8.856714902180975,
-      "theta_at_entry": -92.26540260095796,
-      "iv_at_entry": 70.55630106766198,
-      "entry_price": 0.004,
-      "entry_mark_price": 0.0042692,
-      "entry_price_usd": 181.96,
-      "entry_spot": 45488.98,
-      "contracts": 0.2,
-      "entry_ts": "2026-12-18 21:08:41 UTC",
-      "hedge_qty": -0.02403,
-      "hedge_entry_spot": 45488.98,
-      "hedge_avg_entry": 45496.57,
-      "hedge_rebalances": 1,
-      "hedge_history": [
-        {
-          "ts": "2026-12-18 21:08:41 UTC",
-          "side": "SELL",
-          "qty": -0.02403,
-          "spot": 45488.98,
-          "perp_price": 45496.57,
-          "qty_before": 0.0,
-          "qty_after": -0.02403,
-          "vwap_before": 0.0,
-          "vwap_after": 45496.57,
-          "drift": 0.12015,
-          "note": "hedge initial (perp mark $45496.57 vs index $45488.98)"
-        }
-      ],
-      "entry_score": 0.463,
-      "entry_sizing_btc": 0.2
-    },
-    {
       "instrument_name": "BTC-1JAN27-35000-P",
       "strike": 35000.0,
       "expiry_dt": "2027-01-01 08:00:00+00:00",
@@ -306,10 +268,10 @@
     }
   ],
   "hedge": {
-    "qty": -0.12566,
-    "avg_entry": 44989.77,
-    "rebalances": 154,
-    "realized_pnl_usd": -2463.16,
+    "qty": 0.0,
+    "avg_entry": 45422.37,
+    "rebalances": 155,
+    "realized_pnl_usd": -2517.52,
     "history": [
       {
         "ts": "2026-06-07 03:32:05 UTC",
@@ -2606,6 +2568,21 @@
         "realized_cumul_usd": -2463.16,
         "delta_net_after_pct": -0.0,
         "note": "hedge net apr\u00e8s entr\u00e9e (BTC-19DEC26-39000-P) \u00b7 rachat partiel \u2014 VWAP entr\u00e9e inchang\u00e9"
+      },
+      {
+        "ts": "2026-12-22 14:58:52 UTC",
+        "side": "BUY",
+        "qty": 0.12566,
+        "spot": 45422.37,
+        "qty_before": -0.12566,
+        "qty_after": 0.0,
+        "vwap_before": 44989.77,
+        "vwap_after": 45422.37,
+        "drift": 0.12566,
+        "realized_pnl_usd": -54.36,
+        "realized_cumul_usd": -2517.52,
+        "delta_net_after_pct": 0.0,
+        "note": "rachat partiel \u2014 VWAP entr\u00e9e inchang\u00e9"
       }
     ]
   },
@@ -10170,6 +10147,51 @@
       "exit_reason": "expiration",
       "pnl_btc": 0.00148,
       "pnl_usd": 66.31
+    },
+    {
+      "instrument_name": "BTC-22DEC26-42000-P",
+      "strike": 42000.0,
+      "expiry_dt": "2026-12-22 08:00:00+00:00",
+      "tte_at_entry": 3.45,
+      "delta_at_entry": -0.12015023656333079,
+      "gamma_at_entry": 6.292438388403381e-05,
+      "vega_at_entry": 8.856714902180975,
+      "theta_at_entry": -92.26540260095796,
+      "iv_at_entry": 70.55630106766198,
+      "entry_price": 0.004,
+      "entry_mark_price": 0.0042692,
+      "entry_price_usd": 181.96,
+      "entry_spot": 45488.98,
+      "contracts": 0.2,
+      "entry_ts": "2026-12-18 21:08:41 UTC",
+      "hedge_qty": -0.02403,
+      "hedge_entry_spot": 45488.98,
+      "hedge_avg_entry": 45496.57,
+      "hedge_rebalances": 1,
+      "hedge_history": [
+        {
+          "ts": "2026-12-18 21:08:41 UTC",
+          "side": "SELL",
+          "qty": -0.02403,
+          "spot": 45488.98,
+          "perp_price": 45496.57,
+          "qty_before": 0.0,
+          "qty_after": -0.02403,
+          "vwap_before": 0.0,
+          "vwap_after": 45496.57,
+          "drift": 0.12015,
+          "note": "hedge initial (perp mark $45496.57 vs index $45488.98)"
+        }
+      ],
+      "entry_score": 0.463,
+      "entry_sizing_btc": 0.2,
+      "exit_price": 0.0,
+      "exit_spot": 44879.62,
+      "exit_ts": "2026-12-22 14:58:46 UTC",
+      "tte_at_exit": 0.0,
+      "exit_reason": "expiration",
+      "pnl_btc": 0.0008,
+      "pnl_usd": 36.39
     }
   ],
   "last_updated": "2026-08-17 15:16:38 UTC",
