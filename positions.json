@@ -265,6 +265,44 @@
       ],
       "entry_score": 0.56,
       "entry_sizing_btc": 0.3
+    },
+    {
+      "instrument_name": "BTC-1JAN27-38000-P",
+      "strike": 38000.0,
+      "expiry_dt": "2027-01-01 08:00:00+00:00",
+      "tte_at_entry": 9.28,
+      "delta_at_entry": -0.05753611627746813,
+      "gamma_at_entry": 1.6291322334686134e-05,
+      "vega_at_entry": 8.731772857764204,
+      "theta_at_entry": -43.96039959831745,
+      "iv_at_entry": 92.39532753425009,
+      "entry_price": 0.0037,
+      "entry_mark_price": 0.00387882,
+      "entry_price_usd": 175.69,
+      "entry_spot": 47484.51,
+      "contracts": 0.3,
+      "entry_ts": "2026-12-23 01:22:40 UTC",
+      "hedge_qty": -0.01726,
+      "hedge_entry_spot": 47484.51,
+      "hedge_avg_entry": 47502.37,
+      "hedge_rebalances": 1,
+      "hedge_history": [
+        {
+          "ts": "2026-12-23 01:22:40 UTC",
+          "side": "SELL",
+          "qty": -0.01726,
+          "spot": 47484.51,
+          "perp_price": 47502.37,
+          "qty_before": 0.0,
+          "qty_after": -0.01726,
+          "vwap_before": 0.0,
+          "vwap_after": 47502.37,
+          "drift": 0.05754,
+          "note": "hedge initial (perp mark $47502.37 vs index $47484.51)"
+        }
+      ],
+      "entry_score": 0.59,
+      "entry_sizing_btc": 0.3
     }
   ],
   "hedge": {
