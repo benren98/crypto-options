@@ -16108,5 +16108,23 @@
     "pnl_total": -2313.34,
     "theta_daily": 11.87,
     "n_positions": 4
+  },
+  {
+    "ts": "2026-12-30 03:00:33 UTC",
+    "spot": 48203.74,
+    "tte_days": 9.2079,
+    "delta_pct": 1.199,
+    "net_delta_pct": 1.319,
+    "gamma_pts": 0.2323,
+    "iv_pct": 76.71,
+    "dvol": 60.0,
+    "hv_5d": 32.52,
+    "hv_10d": 49.94,
+    "hv_30d": 84.35,
+    "pnl_option": 205.63,
+    "pnl_hedge": -2517.52,
+    "pnl_total": -2311.89,
+    "theta_daily": 10.47,
+    "n_positions": 4
   }
 ]
