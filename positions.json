@@ -37,6 +37,44 @@
       ],
       "entry_score": 0.451,
       "entry_sizing_btc": 0.2
+    },
+    {
+      "instrument_name": "BTC-8JAN27-40000-P",
+      "strike": 40000.0,
+      "expiry_dt": "2027-01-08 08:00:00+00:00",
+      "tte_at_entry": 6.19,
+      "delta_at_entry": -0.06836757730809073,
+      "gamma_at_entry": 2.383305409773381e-05,
+      "vega_at_entry": 8.118105489011773,
+      "theta_at_entry": -58.924372487372146,
+      "iv_at_entry": 89.3130964999427,
+      "entry_price": 0.0036,
+      "entry_mark_price": 0.00369214,
+      "entry_price_usd": 170.12,
+      "entry_spot": 47256.04,
+      "contracts": 0.4,
+      "entry_ts": "2027-01-02 03:27:18 UTC",
+      "hedge_qty": -0.02735,
+      "hedge_entry_spot": 47256.04,
+      "hedge_avg_entry": 47255.73,
+      "hedge_rebalances": 1,
+      "hedge_history": [
+        {
+          "ts": "2027-01-02 03:27:18 UTC",
+          "side": "SELL",
+          "qty": -0.02735,
+          "spot": 47256.04,
+          "perp_price": 47255.73,
+          "qty_before": 0.0,
+          "qty_after": -0.02735,
+          "vwap_before": 0.0,
+          "vwap_after": 47255.73,
+          "drift": 0.06837,
+          "note": "hedge initial (perp mark $47255.73 vs index $47256.04)"
+        }
+      ],
+      "entry_score": 0.63,
+      "entry_sizing_btc": 0.4
     }
   ],
   "hedge": {
