@@ -113,12 +113,50 @@
       ],
       "entry_score": 0.599,
       "entry_sizing_btc": 0.3
+    },
+    {
+      "instrument_name": "BTC-6JAN27-42000-P",
+      "strike": 42000.0,
+      "expiry_dt": "2027-01-06 08:00:00+00:00",
+      "tte_at_entry": 3.61,
+      "delta_at_entry": -0.08639067853545312,
+      "gamma_at_entry": 3.9837642543381307e-05,
+      "vega_at_entry": 7.351786498651782,
+      "theta_at_entry": -86.29666794029725,
+      "iv_at_entry": 83.6485397259484,
+      "entry_price": 0.0033,
+      "entry_mark_price": 0.0034477,
+      "entry_price_usd": 154.9,
+      "entry_spot": 46940.19,
+      "contracts": 0.3,
+      "entry_ts": "2027-01-02 17:24:04 UTC",
+      "hedge_qty": -0.02592,
+      "hedge_entry_spot": 46940.19,
+      "hedge_avg_entry": 46939.5,
+      "hedge_rebalances": 1,
+      "hedge_history": [
+        {
+          "ts": "2027-01-02 17:24:04 UTC",
+          "side": "SELL",
+          "qty": -0.02592,
+          "spot": 46940.19,
+          "perp_price": 46939.5,
+          "qty_before": 0.0,
+          "qty_after": -0.02592,
+          "vwap_before": 0.0,
+          "vwap_after": 46939.5,
+          "drift": 0.08639,
+          "note": "hedge initial (perp mark $46939.50 vs index $46940.19)"
+        }
+      ],
+      "entry_score": 0.546,
+      "entry_sizing_btc": 0.3
     }
   ],
   "hedge": {
-    "qty": 0.0,
-    "avg_entry": 45422.37,
-    "rebalances": 155,
+    "qty": -0.07914,
+    "avg_entry": 46940.19,
+    "rebalances": 156,
     "realized_pnl_usd": -2517.52,
     "history": [
       {
@@ -2431,6 +2469,21 @@
         "realized_cumul_usd": -2517.52,
         "delta_net_after_pct": 0.0,
         "note": "rachat partiel \u2014 VWAP entr\u00e9e inchang\u00e9"
+      },
+      {
+        "ts": "2027-01-02 17:24:04 UTC",
+        "side": "SELL",
+        "qty": -0.07914,
+        "spot": 46940.19,
+        "qty_before": 0.0,
+        "qty_after": -0.07914,
+        "vwap_before": 45422.37,
+        "vwap_after": 46940.19,
+        "drift": -0.07914,
+        "realized_pnl_usd": 0.0,
+        "realized_cumul_usd": -2517.52,
+        "delta_net_after_pct": 0.0,
+        "note": "hedge net apr\u00e8s entr\u00e9e (BTC-6JAN27-42000-P) \u00b7 short augment\u00e9 \u2014 VWAP recalcul\u00e9"
       }
     ]
   },
